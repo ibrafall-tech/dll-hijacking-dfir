@@ -90,6 +90,12 @@ Les détails (détection, capture mémoire, Volatility) sont dans le [rapport](R
 - **Sysinternals** : Process Monitor, Process Explorer, Listdlls
 - **Volatility 3** (analyse de la mémoire)
 
+## Projets liés
+
+- 📊 [wazuh-siem-lab](https://github.com/ibrafall-tech/wazuh-siem-lab) : supervision SIEM avec Wazuh (agents, Syslog, FIM, vulnérabilités, SCA, règle personnalisée)
+- 🛡️ [snort3-ids-lab](https://github.com/ibrafall-tech/snort3-ids-lab) : IDS réseau avec Snort 3 compilé depuis les sources
+- 🛡️ [suricata-ids-lab](https://github.com/ibrafall-tech/suricata-ids-lab) : IDS réseau avec Suricata 8, comparé à Snort
+
 ## Auteur
 
 **Ibrahima FALL** — Master 2 Systèmes, Réseaux et Télécommunications (ESP / UCAD, Dakar).
