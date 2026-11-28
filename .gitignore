@@ -1,0 +1,11 @@
+# Binaires compilés
+*.exe
+*.dll
+*.o
+*.obj
+# Dumps mémoire (volumineux)
+*.elf
+*.raw
+# Python
+__pycache__/
+*.pyc
